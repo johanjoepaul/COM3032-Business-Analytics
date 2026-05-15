@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # COM3032 / COMM074 - Business Analytics with Data Visualisation
 # Group Project - University of Surrey 2025-26
 
@@ -82,3 +83,6 @@ No changes to file paths needed — just keep the folder structure intact.
 **Source:** https://archive.ics.uci.edu/dataset/502/online+retail+ii  
 **Description:** Real transactions from a UK-based online retailer (2009-2011)  
 **Size:** ~1 million rows, 8 columns
+=======
+# COM3032-Business-Analytics
+>>>>>>> a2e3c039cdde7cbd7b9c6e94e3f6a782a8aac677
